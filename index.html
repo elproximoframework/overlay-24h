@@ -359,15 +359,6 @@
       <span class="clock-utc" id="clock-utc">00:00 UTC</span>
     </div>
 
-    <!-- Panel programación -->
-    <aside class="schedule-panel" id="schedule-panel">
-      <div class="schedule-header">
-        <span class="schedule-title" id="schedule-title">PROGRAMACIÓN</span>
-        <span class="schedule-loop">BUCLE 24H</span>
-      </div>
-      <ul class="schedule-list" id="schedule-list"></ul>
-    </aside>
-
     <!-- Marquesina inferior -->
     <footer class="ticker-bar" id="ticker-bar">
       <div class="ticker-label">EN EMISIÓN</div>
@@ -435,30 +426,9 @@
       document.getElementById('channel-name').textContent = cfg.channelName || FALLBACK_DATA.channelName;
       document.getElementById('live-badge').textContent = cfg.liveBadge || FALLBACK_DATA.liveBadge;
       document.getElementById('tagline').textContent = cfg.tagline || FALLBACK_DATA.tagline;
-      document.getElementById('schedule-title').textContent = cfg.scheduleTitle || "PROGRAMACIÓN";
 
       document.getElementById('clock-box').classList.toggle('hidden', cfg.showClock === false);
-      document.getElementById('schedule-panel').classList.toggle('hidden', cfg.showSchedule === false);
       document.getElementById('ticker-bar').classList.toggle('hidden', cfg.showTicker === false);
-
-      // Render programación
-      const list = document.getElementById('schedule-list');
-      list.innerHTML = '';
-      (cfg.schedule || []).forEach(item => {
-        const li = document.createElement('li');
-        li.className = 'schedule-item' + (item.active ? ' active' : '');
-        li.innerHTML = `
-          <div class="item-meta">
-            <span class="item-tag"></span>
-            <span class="item-dur"></span>
-          </div>
-          <div class="item-title"></div>
-        `;
-        li.querySelector('.item-tag').textContent = item.tag || '';
-        li.querySelector('.item-dur').textContent = item.duration || '';
-        li.querySelector('.item-title').textContent = item.title || '';
-        list.appendChild(li);
-      });
 
       // Render ticker (duplicado x2 para bucle continuo sin saltos)
       const track = document.getElementById('ticker-track');

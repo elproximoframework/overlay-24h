@@ -3,7 +3,7 @@
   "liveBadge": "EN DIRECTO 24H",
   "tagline": "IA · ESPACIO · INGENIERÍA",
   "showClock": true,
-  "showSchedule": true,
+  "showSchedule": false,
   "showTicker": true,
   "tickerSpeedSeconds": 42,
   "scheduleTitle": "PROGRAMACIÓN",
