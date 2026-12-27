@@ -5,12 +5,8 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 72,
+  "tickerSpeedSeconds": 80,
   "messages": [
-    {
-      "badge": "22:35 ESP",
-      "text": "Noticias Espacio y SpaceX (Edición 26 Dic)"
-    },
     {
       "badge": "23:11 ESP",
       "text": "IA en el Espacio"
@@ -41,7 +37,15 @@
     },
     {
       "badge": "04:04 ESP",
+      "text": "Las Empresas de Elon Musk"
+    },
+    {
+      "badge": "05:04 ESP",
       "text": "Noticias IA (Edición 27 Dic)"
+    },
+    {
+      "badge": "05:33 ESP",
+      "text": "Noticias Espacio y SpaceX (Edición 26 Dic)"
     }
   ]
 }
