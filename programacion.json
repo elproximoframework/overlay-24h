@@ -5,12 +5,8 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 62,
+  "tickerSpeedSeconds": 72,
   "messages": [
-    {
-      "badge": "22:06 ESP",
-      "text": "Noticias IA (Edición 27 Dic)"
-    },
     {
       "badge": "22:35 ESP",
       "text": "Noticias Espacio y SpaceX (Edición 26 Dic)"
@@ -38,6 +34,14 @@
     {
       "badge": "02:17 ESP",
       "text": "Hogar Inteligente"
+    },
+    {
+      "badge": "03:05 ESP",
+      "text": "Historia de la Inteligencia Artificial"
+    },
+    {
+      "badge": "04:04 ESP",
+      "text": "Noticias IA (Edición 27 Dic)"
     }
   ]
 }
