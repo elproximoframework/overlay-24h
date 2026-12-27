@@ -1,0 +1,60 @@
+{
+  "channelName": "EL PRÓXIMO FRAMEWORK",
+  "liveBadge": "EN DIRECTO 24H",
+  "tagline": "IA · ESPACIO · INGENIERÍA",
+  "showClock": true,
+  "showSchedule": true,
+  "showTicker": true,
+  "tickerSpeedSeconds": 42,
+  "scheduleTitle": "PROGRAMACIÓN",
+  "schedule": [
+    {
+      "tag": "IA",
+      "title": "Noticias IA · Edición 27 Dic",
+      "duration": "28 min",
+      "active": true
+    },
+    {
+      "tag": "SPACEX",
+      "title": "Colossus 3 y SpaceX",
+      "duration": "28 min",
+      "active": false
+    },
+    {
+      "tag": "ENERGÍA",
+      "title": "Energía Nuclear y Refrigeración IA",
+      "duration": "25 min",
+      "active": false
+    },
+    {
+      "tag": "ESPACIO",
+      "title": "IA en el Espacio",
+      "duration": "35 min",
+      "active": false
+    },
+    {
+      "tag": "SPACEX",
+      "title": "Noticias Espacio · Edición 26 Dic",
+      "duration": "31 min",
+      "active": false
+    }
+  ],
+  "messages": [
+    {
+      "badge": "DIRECTO 24H",
+      "text": "Bienvenido al canal 24 horas de El Próximo Framework: análisis diario de Inteligencia Artificial, SpaceX e Ingeniería."
+    },
+    {
+      "badge": "CHAT",
+      "text": "¿Qué tema o documental te gustaría ver en la próxima emisión? Déjalo en el chat en directo."
+    },
+    {
+      "badge": "HOY EN PARRILLA",
+      "text": "Noticias IA (27 Dic) · Colossus 3 · Energía Nuclear para IA · IA en el Espacio · Noticias Espacio (26 Dic)."
+    },
+    {
+      "badge": "COMUNIDAD",
+      "text": "Suscríbete y activa la campanita para no perderte los episodios diarios y documentales especiales."
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0" />
+  <title>El Próximo Framework — Overlay 24H</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --accent: #21a6f5;
+      --accent-soft: rgba(33, 166, 245, 0.22);
+      --live-red: #ff3b4e;
+      --bg-panel: rgba(9, 14, 24, 0.78);
+      --bg-panel-strong: rgba(9, 14, 24, 0.88);
+      --border: rgba(255, 255, 255, 0.14);
+      --text-main: #f5f8fc;
+      --text-muted: #9eb0c7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: transparent !important;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Solo para vista previa local: abre index.html?preview=1 */
+    body.preview-mode {
+      background:
+        radial-gradient(circle at 30% 35%, rgba(33, 166, 245, 0.22), transparent 55%),
+        radial-gradient(circle at 75% 65%, rgba(120, 80, 255, 0.18), transparent 50%),
+        linear-gradient(135deg, #0b1120 0%, #111c33 50%, #090e18 100%) !important;
+    }
+
+    .frame {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      pointer-events: none;
+    }
+
+    /* Borde cinematográfico ultra-sutil */
+    .frame::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    /* ================= TOP BAR ================= */
+    .top-left {
+      position: absolute;
+      top: 28px;
+      left: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: rgba(255, 59, 78, 0.18);
+      border: 1px solid rgba(255, 59, 78, 0.55);
+      backdrop-filter: blur(12px);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .live-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--live-red);
+      box-shadow: 0 0 12px var(--live-red);
+      animation: pulse 1.6s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-sep {
+      width: 1px;
+      height: 14px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .brand-tag {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+    }
+
+    .top-right {
+      position: absolute;
+      top: 28px;
+      right: 32px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .clock-zone {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+    }
+
+    .clock-utc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-left: 6px;
+      padding-left: 10px;
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    /* ================= SCHEDULE CARD ================= */
+    .schedule-panel {
+      position: absolute;
+      top: 90px;
+      right: 32px;
+      width: 315px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 16px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+    }
+
+    .schedule-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .schedule-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .schedule-loop {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .schedule-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      list-style: none;
+    }
+
+    .schedule-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .schedule-item.active {
+      background: linear-gradient(90deg, rgba(33, 166, 245, 0.22), rgba(33, 166, 245, 0.06));
+      border-color: rgba(33, 166, 245, 0.55);
+    }
+
+    .item-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .item-tag {
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .schedule-item.active .item-tag::before {
+      content: "▶ ";
+    }
+
+    .item-dur {
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .item-title {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-main);
+    }
+
+    /* ================= BOTTOM TICKER ================= */
+    .ticker-bar {
+      position: absolute;
+      left: 32px;
+      right: 32px;
+      bottom: 24px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      background: var(--bg-panel-strong);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .ticker-label {
+      flex: 0 0 auto;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      background: linear-gradient(135deg, #1687d9 0%, #21a6f5 100%);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ffffff;
+      z-index: 2;
+    }
+
+    .ticker-viewport {
+      position: relative;
+      flex: 1 1 auto;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      will-change: transform;
+      animation: ticker-scroll var(--ticker-duration, 42s) linear infinite;
+    }
+
+    @keyframes ticker-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .ticker-msg {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-right: 48px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .msg-badge {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(33, 166, 245, 0.45);
+      color: #7cd0ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <!-- Cabecera izquierda -->
+    <div class="top-left">
+      <div class="live-pill">
+        <span class="live-dot"></span>
+        <span id="live-badge">EN DIRECTO 24H</span>
+      </div>
+      <div class="brand-pill">
+        <span class="brand-name" id="channel-name">EL PRÓXIMO FRAMEWORK</span>
+        <span class="brand-sep"></span>
+        <span class="brand-tag" id="tagline">IA · ESPACIO · INGENIERÍA</span>
+      </div>
+    </div>
+
+    <!-- Reloj derecha -->
+    <div class="top-right" id="clock-box">
+      <span id="clock-local">00:00:00</span>
+      <span class="clock-zone">ESP</span>
+      <span class="clock-utc" id="clock-utc">00:00 UTC</span>
+    </div>
+
+    <!-- Panel programación -->
+    <aside class="schedule-panel" id="schedule-panel">
+      <div class="schedule-header">
+        <span class="schedule-title" id="schedule-title">PROGRAMACIÓN</span>
+        <span class="schedule-loop">BUCLE 24H</span>
+      </div>
+      <ul class="schedule-list" id="schedule-list"></ul>
+    </aside>
+
+    <!-- Marquesina inferior -->
+    <footer class="ticker-bar" id="ticker-bar">
+      <div class="ticker-label">EN EMISIÓN</div>
+      <div class="ticker-viewport">
+        <div class="ticker-track" id="ticker-track"></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Modo preview si se abre localmente con ?preview=1
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('preview') === '1') {
+      document.body.classList.add('preview-mode');
+    }
+
+    const FALLBACK_DATA = {
+      channelName: "EL PRÓXIMO FRAMEWORK",
+      liveBadge: "EN DIRECTO 24H",
+      tagline: "IA · ESPACIO · INGENIERÍA",
+      showClock: true,
+      showSchedule: true,
+      showTicker: true,
+      tickerSpeedSeconds: 42,
+      scheduleTitle: "PROGRAMACIÓN",
+      schedule: [
+        { tag: "IA", title: "Noticias IA · Edición 27 Dic", duration: "28 min", active: true },
+        { tag: "SPACEX", title: "Colossus 3 y SpaceX", duration: "28 min", active: false },
+        { tag: "ENERGÍA", title: "Energía Nuclear y Refrigeración IA", duration: "25 min", active: false },
+        { tag: "ESPACIO", title: "IA en el Espacio", duration: "35 min", active: false },
+        { tag: "SPACEX", title: "Noticias Espacio · Edición 26 Dic", duration: "31 min", active: false }
+      ],
+      messages: [
+        { badge: "DIRECTO 24H", text: "Bienvenido al canal 24 horas de El Próximo Framework: análisis diario de IA, SpaceX e Ingeniería." },
+        { badge: "CHAT", text: "¿Qué tema o documental te gustaría ver en la próxima emisión? Déjalo en el chat." }
+      ]
+    };
+
+    function updateClock() {
+      const now = new Date();
+      const esp = new Intl.DateTimeFormat('es-ES', {
+        timeZone: 'Europe/Madrid',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+      }).format(now);
+      const utc = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'UTC',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).format(now);
+      document.getElementById('clock-local').textContent = esp;
+      document.getElementById('clock-utc').textContent = `${utc} UTC`;
+    }
+
+    let lastRenderedJson = "";
+
+    function renderConfig(cfg) {
+      const serialized = JSON.stringify(cfg);
+      if (serialized === lastRenderedJson) return;
+      lastRenderedJson = serialized;
+
+      document.getElementById('channel-name').textContent = cfg.channelName || FALLBACK_DATA.channelName;
+      document.getElementById('live-badge').textContent = cfg.liveBadge || FALLBACK_DATA.liveBadge;
+      document.getElementById('tagline').textContent = cfg.tagline || FALLBACK_DATA.tagline;
+      document.getElementById('schedule-title').textContent = cfg.scheduleTitle || "PROGRAMACIÓN";
+
+      document.getElementById('clock-box').classList.toggle('hidden', cfg.showClock === false);
+      document.getElementById('schedule-panel').classList.toggle('hidden', cfg.showSchedule === false);
+      document.getElementById('ticker-bar').classList.toggle('hidden', cfg.showTicker === false);
+
+      // Render programación
+      const list = document.getElementById('schedule-list');
+      list.innerHTML = '';
+      (cfg.schedule || []).forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'schedule-item' + (item.active ? ' active' : '');
+        li.innerHTML = `
+          <div class="item-meta">
+            <span class="item-tag"></span>
+            <span class="item-dur"></span>
+          </div>
+          <div class="item-title"></div>
+        `;
+        li.querySelector('.item-tag').textContent = item.tag || '';
+        li.querySelector('.item-dur').textContent = item.duration || '';
+        li.querySelector('.item-title').textContent = item.title || '';
+        list.appendChild(li);
+      });
+
+      // Render ticker (duplicado x2 para bucle continuo sin saltos)
+      const track = document.getElementById('ticker-track');
+      track.style.setProperty('--ticker-duration', `${cfg.tickerSpeedSeconds || 42}s`);
+      const msgs = cfg.messages && cfg.messages.length ? cfg.messages : FALLBACK_DATA.messages;
+      const buildGroup = () => msgs.map(m => {
+        const span = document.createElement('span');
+        span.className = 'ticker-msg';
+        const b = document.createElement('span');
+        b.className = 'msg-badge';
+        b.textContent = m.badge || 'INFO';
+        const t = document.createElement('span');
+        t.textContent = m.text || '';
+        span.appendChild(b);
+        span.appendChild(t);
+        return span;
+      });
+
+      track.innerHTML = '';
+      [...buildGroup(), ...buildGroup()].forEach(el => track.appendChild(el));
+    }
+
+    async function loadConfig() {
+      try {
+        const res = await fetch(`./programacion.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        renderConfig(data);
+      } catch (err) {
+        renderConfig(FALLBACK_DATA);
+      }
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+    loadConfig();
+    // Recarga automática cada 30 segundos para actualizar mensajes/parrilla en directo
+    setInterval(loadConfig, 30000);
+  </script>
+</body>
+</html>
