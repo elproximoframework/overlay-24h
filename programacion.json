@@ -5,28 +5,11 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 84,
+  "tickerSpeedSeconds": 88,
   "messages": [
     {
       "badge": "EPF LIVE 24H",
       "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
-    },
-    {
-      "badge": "12:03 ESP",
-      "text": "IA en el Espacio"
-    },
-    {
-      "badge": "12:44 ESP",
-      "text": "Energía Nuclear y Refrigeración IA"
-    },
-    {
-      "badge": "13:14 ESP · IMPORTANTE",
-      "text": "ESTRENO: Directo Noticias Espacio y SpaceX (28 Dic)",
-      "important": true
-    },
-    {
-      "badge": "13:52 ESP",
-      "text": "Colossus 3 y SpaceX"
     },
     {
       "badge": "14:20 ESP",
@@ -37,16 +20,37 @@
       "text": "China vs EEUU: Silicio e IA"
     },
     {
-      "badge": "15:47 ESP",
+      "badge": "15:47 ESP · IMPORTANTE",
+      "text": "ESTRENO: Noticias IA (28 Dic)",
+      "important": true
+    },
+    {
+      "badge": "16:08 ESP",
+      "text": "Noticias Espacio y SpaceX (28 Dic)"
+    },
+    {
+      "badge": "16:47 ESP",
       "text": "Hogar Inteligente"
     },
     {
-      "badge": "16:35 ESP",
+      "badge": "17:35 ESP",
       "text": "Historia de la Inteligencia Artificial"
     },
     {
-      "badge": "17:35 ESP",
+      "badge": "18:34 ESP",
       "text": "Las Empresas de Elon Musk"
+    },
+    {
+      "badge": "19:34 ESP",
+      "text": "IA en el Espacio"
+    },
+    {
+      "badge": "20:16 ESP",
+      "text": "Energía Nuclear y Refrigeración IA"
+    },
+    {
+      "badge": "20:46 ESP",
+      "text": "Colossus 3 y SpaceX"
     }
   ]
 }
