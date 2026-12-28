@@ -5,8 +5,12 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 72,
+  "tickerSpeedSeconds": 80,
   "messages": [
+    {
+      "badge": "EPF LIVE 24H",
+      "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
+    },
     {
       "badge": "09:15 ESP",
       "text": "Hogar Inteligente"
