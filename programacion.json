@@ -5,7 +5,7 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 64,
+  "tickerSpeedSeconds": 72,
   "messages": [
     {
       "badge": "09:15 ESP",
@@ -36,7 +36,12 @@
       "text": "Coches Autónomos"
     },
     {
-      "badge": "14:25 ESP",
+      "badge": "14:25 ESP · IMPORTANTE",
+      "text": "ESTRENO: Directo Noticias Espacio y SpaceX (28 Dic)",
+      "important": true
+    },
+    {
+      "badge": "~15:00 ESP",
       "text": "China vs EEUU: Silicio e IA"
     }
   ]
