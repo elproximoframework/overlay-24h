@@ -286,6 +286,17 @@
       text-transform: uppercase;
       color: #ffffff;
       z-index: 2;
+      transition: background 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .ticker-bar.has-premiere {
+      border-color: rgba(255, 59, 78, 0.55);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48), 0 0 22px rgba(255, 59, 78, 0.22);
+    }
+
+    .ticker-bar.has-premiere .ticker-label {
+      background: linear-gradient(135deg, #c81424 0%, #ff3b4e 100%);
+      box-shadow: 4px 0 18px rgba(255, 59, 78, 0.55);
     }
 
     .ticker-viewport {
@@ -374,7 +385,7 @@
 
     <!-- Marquesina inferior -->
     <footer class="ticker-bar" id="ticker-bar">
-      <div class="ticker-label">EN EMISIÓN</div>
+      <div class="ticker-label" id="ticker-label">EN EMISIÓN</div>
       <div class="ticker-viewport">
         <div class="ticker-track" id="ticker-track"></div>
       </div>
@@ -441,12 +452,17 @@
       document.getElementById('tagline').textContent = cfg.tagline || FALLBACK_DATA.tagline;
 
       document.getElementById('clock-box').classList.toggle('hidden', cfg.showClock === false);
-      document.getElementById('ticker-bar').classList.toggle('hidden', cfg.showTicker === false);
+      const tickerBar = document.getElementById('ticker-bar');
+      const tickerLabel = document.getElementById('ticker-label');
+      tickerBar.classList.toggle('hidden', cfg.showTicker === false);
 
       // Render ticker (duplicado x2 para bucle continuo sin saltos)
       const track = document.getElementById('ticker-track');
       track.style.setProperty('--ticker-duration', `${cfg.tickerSpeedSeconds || 42}s`);
       const msgs = cfg.messages && cfg.messages.length ? cfg.messages : FALLBACK_DATA.messages;
+      const hasPremiere = cfg.premiereMode === true || msgs.some(m => m.important);
+      tickerBar.classList.toggle('has-premiere', hasPremiere);
+      tickerLabel.textContent = cfg.tickerLabel || (hasPremiere ? '★ ESTRENO HOY' : 'EN EMISIÓN');
       const buildGroup = () => msgs.map(m => {
         const span = document.createElement('span');
         span.className = 'ticker-msg' + (m.important ? ' important' : '');
