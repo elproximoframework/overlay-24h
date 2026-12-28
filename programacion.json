@@ -5,52 +5,74 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 88,
+  "tickerLabel": "EPF LIVE 24H",
+  "tickerSpeedSeconds": 135,
   "messages": [
     {
       "badge": "EPF LIVE 24H",
       "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
     },
     {
-      "badge": "14:20 ESP",
-      "text": "Coches Autónomos"
-    },
-    {
-      "badge": "15:03 ESP",
-      "text": "China vs EEUU: Silicio e IA"
-    },
-    {
-      "badge": "15:47 ESP · IMPORTANTE",
-      "text": "ESTRENO: Noticias IA (28 Dic)",
-      "important": true
-    },
-    {
-      "badge": "16:08 ESP",
-      "text": "Noticias Espacio y SpaceX (28 Dic)"
-    },
-    {
-      "badge": "16:47 ESP",
-      "text": "Hogar Inteligente"
-    },
-    {
-      "badge": "17:35 ESP",
-      "text": "Historia de la Inteligencia Artificial"
-    },
-    {
       "badge": "18:34 ESP",
       "text": "Las Empresas de Elon Musk"
     },
     {
-      "badge": "19:34 ESP",
-      "text": "IA en el Espacio"
+      "badge": "19:34 ESP · NOTICIAS",
+      "text": "Noticias IA (28 Dic)",
+      "important": true
     },
     {
-      "badge": "20:16 ESP",
-      "text": "Energía Nuclear y Refrigeración IA"
+      "badge": "19:55 ESP · NOTICIAS",
+      "text": "Noticias Espacio y SpaceX (28 Dic)",
+      "important": true
     },
     {
-      "badge": "20:46 ESP",
+      "badge": "20:34 ESP",
+      "text": "Coches Autónomos"
+    },
+    {
+      "badge": "21:17 ESP",
+      "text": "Silicon Valley"
+    },
+    {
+      "badge": "22:09 ESP",
+      "text": "Historia de la Inteligencia Artificial"
+    },
+    {
+      "badge": "23:08 ESP",
+      "text": "Jensen Huang y NVIDIA"
+    },
+    {
+      "badge": "23:48 ESP",
+      "text": "China vs EEUU: Silicio e IA"
+    },
+    {
+      "badge": "00:32 ESP",
+      "text": "Motores de Starship"
+    },
+    {
+      "badge": "01:12 ESP",
+      "text": "Robótica Humanoide"
+    },
+    {
+      "badge": "01:55 ESP",
+      "text": "Hardware para la IA"
+    },
+    {
+      "badge": "02:37 ESP",
+      "text": "Ecosistema de Herramientas OpenAI"
+    },
+    {
+      "badge": "03:12 ESP",
+      "text": "Centros de Datos en EEUU"
+    },
+    {
+      "badge": "04:00 ESP",
       "text": "Colossus 3 y SpaceX"
+    },
+    {
+      "badge": "04:27 ESP",
+      "text": "Hogar Inteligente"
     }
   ]
 }
