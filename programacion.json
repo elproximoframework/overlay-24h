@@ -5,107 +5,157 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerSpeedSeconds": 192,
+  "tickerLabel": "★ ESTRENO HOY",
+  "tickerSpeedSeconds": 222,
   "messages": [
     {
       "badge": "EPF LIVE 24H",
       "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
     },
     {
-      "badge": "09:13 ESP",
-      "text": "Coches Autónomos"
+      "badge": "00:02 ESP",
+      "text": "Las Empresas de Elon Musk"
     },
     {
-      "badge": "09:56 ESP · IMPORTANTE",
-      "text": "ESTRENO: Noticias IA (2026-12-28)",
+      "badge": "01:02 ESP · ESTRENO",
+      "text": "ESTRENO: Noticias Espacio y SpaceX (2026-12-29)",
       "important": true
     },
     {
-      "badge": "10:17 ESP · IMPORTANTE",
-      "text": "ESTRENO: Noticias Espacio y SpaceX (2026-12-28)",
-      "important": true
+      "badge": "01:29 ESP",
+      "text": "Fábricas de IA en China"
     },
     {
-      "badge": "10:56 ESP",
+      "badge": "02:08 ESP",
+      "text": "Historia de la Computación Cuántica"
+    },
+    {
+      "badge": "02:47 ESP",
+      "text": "Historia de la Criptografía y Ciberseguridad"
+    },
+    {
+      "badge": "03:25 ESP",
+      "text": "Noticias IA (2026-12-28)"
+    },
+    {
+      "badge": "03:46 ESP",
+      "text": "Curso: Python para Inteligencia Artificial"
+    },
+    {
+      "badge": "04:52 ESP",
       "text": "Hardware para la IA"
     },
     {
-      "badge": "11:38 ESP",
+      "badge": "05:34 ESP",
+      "text": "Curso: Machine Learning"
+    },
+    {
+      "badge": "06:22 ESP",
       "text": "NVIDIA Kyber y Galaxy"
     },
     {
-      "badge": "12:10 ESP",
-      "text": "Jensen Huang y NVIDIA"
-    },
-    {
-      "badge": "12:49 ESP · IMPORTANTE",
-      "text": "ESTRENO: Noticias IA (2026-12-27)",
-      "important": true
-    },
-    {
-      "badge": "13:18 ESP",
-      "text": "Fabricación Extrema de Tesla"
-    },
-    {
-      "badge": "13:54 ESP",
-      "text": "Sedes Tecnológicas en Texas"
-    },
-    {
-      "badge": "14:43 ESP",
-      "text": "Centros de Datos en el Espacio"
-    },
-    {
-      "badge": "15:26 ESP",
-      "text": "Jeff Bezos y Blue Origin"
-    },
-    {
-      "badge": "16:18 ESP",
+      "badge": "06:54 ESP",
       "text": "Motores de Starship"
     },
     {
-      "badge": "16:58 ESP",
+      "badge": "07:34 ESP",
       "text": "Reutilización de Cohetes"
     },
     {
-      "badge": "17:45 ESP",
-      "text": "Robótica Humanoide"
+      "badge": "08:21 ESP",
+      "text": "Centros de Datos en el Espacio"
     },
     {
-      "badge": "18:28 ESP",
-      "text": "Diferencias CPU vs GPU"
-    },
-    {
-      "badge": "19:07 ESP",
-      "text": "Ecosistema de Herramientas OpenAI"
-    },
-    {
-      "badge": "19:43 ESP",
-      "text": "Centros de Datos en EEUU"
-    },
-    {
-      "badge": "20:30 ESP",
-      "text": "Energía Nuclear y Refrigeración IA"
-    },
-    {
-      "badge": "20:59 ESP",
+      "badge": "09:03 ESP",
       "text": "Colossus 3 y SpaceX"
     },
     {
-      "badge": "21:27 ESP",
+      "badge": "09:31 ESP",
+      "text": "Curso: Centros de Datos para IA"
+    },
+    {
+      "badge": "10:37 ESP",
+      "text": "Jensen Huang y NVIDIA"
+    },
+    {
+      "badge": "11:17 ESP",
+      "text": "Curso: Electrónica Básica"
+    },
+    {
+      "badge": "12:07 ESP",
+      "text": "Diferencias CPU vs GPU"
+    },
+    {
+      "badge": "12:45 ESP",
+      "text": "Noticias IA (2026-12-27)"
+    },
+    {
+      "badge": "13:14 ESP",
+      "text": "Jeff Bezos y Blue Origin"
+    },
+    {
+      "badge": "14:06 ESP",
+      "text": "Fabricación Extrema de Tesla"
+    },
+    {
+      "badge": "14:43 ESP",
+      "text": "Sedes Tecnológicas en Texas"
+    },
+    {
+      "badge": "15:32 ESP",
+      "text": "Ecosistema de Herramientas OpenAI"
+    },
+    {
+      "badge": "16:07 ESP",
+      "text": "Curso: Electrónica Digital"
+    },
+    {
+      "badge": "16:54 ESP",
+      "text": "Robótica Humanoide"
+    },
+    {
+      "badge": "17:37 ESP",
+      "text": "Curso: Introducción al IoT"
+    },
+    {
+      "badge": "18:32 ESP",
+      "text": "Coches Autónomos"
+    },
+    {
+      "badge": "19:15 ESP",
+      "text": "Noticias Espacio y SpaceX (2026-12-28)"
+    },
+    {
+      "badge": "19:54 ESP",
       "text": "China vs EEUU: Silicio e IA"
     },
     {
-      "badge": "22:11 ESP",
+      "badge": "20:38 ESP",
+      "text": "Centros de Datos en EEUU"
+    },
+    {
+      "badge": "21:25 ESP",
+      "text": "Energía Nuclear y Refrigeración IA"
+    },
+    {
+      "badge": "21:54 ESP",
+      "text": "IA en el Espacio"
+    },
+    {
+      "badge": "22:36 ESP",
+      "text": "Curso: Introducción a la IA (Parte 3)"
+    },
+    {
+      "badge": "23:34 ESP",
+      "text": "Hogar Inteligente"
+    },
+    {
+      "badge": "00:23 ESP",
       "text": "Silicon Valley"
     },
     {
-      "badge": "23:02 ESP",
+      "badge": "01:14 ESP",
       "text": "Historia de la Inteligencia Artificial"
-    },
-    {
-      "badge": "00:02 ESP",
-      "text": "Las Empresas de Elon Musk"
     }
-  ],
-  "tickerLabel": "EPF LIVE 24H"
+  ]
 }
