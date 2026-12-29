@@ -5,74 +5,107 @@
   "showClock": true,
   "showSchedule": false,
   "showTicker": true,
-  "tickerLabel": "EPF LIVE 24H",
-  "tickerSpeedSeconds": 135,
+  "tickerSpeedSeconds": 192,
   "messages": [
     {
       "badge": "EPF LIVE 24H",
       "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
     },
     {
-      "badge": "18:34 ESP",
-      "text": "Las Empresas de Elon Musk"
-    },
-    {
-      "badge": "19:34 ESP · NOTICIAS",
-      "text": "Noticias IA (28 Dic)",
-      "important": true
-    },
-    {
-      "badge": "19:55 ESP · NOTICIAS",
-      "text": "Noticias Espacio y SpaceX (28 Dic)",
-      "important": true
-    },
-    {
-      "badge": "20:34 ESP",
+      "badge": "09:13 ESP",
       "text": "Coches Autónomos"
     },
     {
-      "badge": "21:17 ESP",
-      "text": "Silicon Valley"
+      "badge": "09:56 ESP · IMPORTANTE",
+      "text": "ESTRENO: Noticias IA (2026-12-28)",
+      "important": true
     },
     {
-      "badge": "22:09 ESP",
-      "text": "Historia de la Inteligencia Artificial"
+      "badge": "10:17 ESP · IMPORTANTE",
+      "text": "ESTRENO: Noticias Espacio y SpaceX (2026-12-28)",
+      "important": true
     },
     {
-      "badge": "23:08 ESP",
-      "text": "Jensen Huang y NVIDIA"
-    },
-    {
-      "badge": "23:48 ESP",
-      "text": "China vs EEUU: Silicio e IA"
-    },
-    {
-      "badge": "00:32 ESP",
-      "text": "Motores de Starship"
-    },
-    {
-      "badge": "01:12 ESP",
-      "text": "Robótica Humanoide"
-    },
-    {
-      "badge": "01:55 ESP",
+      "badge": "10:56 ESP",
       "text": "Hardware para la IA"
     },
     {
-      "badge": "02:37 ESP",
+      "badge": "11:38 ESP",
+      "text": "NVIDIA Kyber y Galaxy"
+    },
+    {
+      "badge": "12:10 ESP",
+      "text": "Jensen Huang y NVIDIA"
+    },
+    {
+      "badge": "12:49 ESP · IMPORTANTE",
+      "text": "ESTRENO: Noticias IA (2026-12-27)",
+      "important": true
+    },
+    {
+      "badge": "13:18 ESP",
+      "text": "Fabricación Extrema de Tesla"
+    },
+    {
+      "badge": "13:54 ESP",
+      "text": "Sedes Tecnológicas en Texas"
+    },
+    {
+      "badge": "14:43 ESP",
+      "text": "Centros de Datos en el Espacio"
+    },
+    {
+      "badge": "15:26 ESP",
+      "text": "Jeff Bezos y Blue Origin"
+    },
+    {
+      "badge": "16:18 ESP",
+      "text": "Motores de Starship"
+    },
+    {
+      "badge": "16:58 ESP",
+      "text": "Reutilización de Cohetes"
+    },
+    {
+      "badge": "17:45 ESP",
+      "text": "Robótica Humanoide"
+    },
+    {
+      "badge": "18:28 ESP",
+      "text": "Diferencias CPU vs GPU"
+    },
+    {
+      "badge": "19:07 ESP",
       "text": "Ecosistema de Herramientas OpenAI"
     },
     {
-      "badge": "03:12 ESP",
+      "badge": "19:43 ESP",
       "text": "Centros de Datos en EEUU"
     },
     {
-      "badge": "04:00 ESP",
+      "badge": "20:30 ESP",
+      "text": "Energía Nuclear y Refrigeración IA"
+    },
+    {
+      "badge": "20:59 ESP",
       "text": "Colossus 3 y SpaceX"
     },
     {
-      "badge": "04:27 ESP",
-      "text": "Hogar Inteligente"
+      "badge": "21:27 ESP",
+      "text": "China vs EEUU: Silicio e IA"
+    },
+    {
+      "badge": "22:11 ESP",
+      "text": "Silicon Valley"
+    },
+    {
+      "badge": "23:02 ESP",
+      "text": "Historia de la Inteligencia Artificial"
+    },
+    {
+      "badge": "00:02 ESP",
+      "text": "Las Empresas de Elon Musk"
     }
-  ]
+  ],
+  "tickerLabel": "EPF LIVE 24H"
 }
