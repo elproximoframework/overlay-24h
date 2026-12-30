@@ -9,6 +9,10 @@
   "tickerSpeedSeconds": 222,
   "messages": [
     {
+      "badge": "EN DIRECTO",
+      "text": "🍔 Quiero una hamburguesa"
+    },
+    {
       "badge": "MENÚ DIRECTO",
       "text": "🍔🦀 Hamburguesa rellena de crustáceo"
     },
