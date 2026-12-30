@@ -9,6 +9,10 @@
   "tickerSpeedSeconds": 222,
   "messages": [
     {
+      "badge": "MENÚ DIRECTO",
+      "text": "🍔🦀 Hamburguesa rellena de crustáceo"
+    },
+    {
       "badge": "EPF LIVE 24H",
       "text": "Emisión en pruebas: a partir del 2 de enero comenzaremos con el canal EPF LIVE 24H. ¡No os lo perdáis, tendremos muchas novedades!"
     },
